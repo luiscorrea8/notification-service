@@ -1,0 +1,11 @@
+openapi: 3.0.3
+info:
+  title: Notification Service API
+  version: 1.0.0
+paths:
+  /api/notifications:
+    get: {summary: List notifications,responses: {'200': {description: OK}}}
+    post: {summary: Create notification,responses: {'201': {description: Created}}}
+  /api/notifications/{id}:
+    get: {summary: Get notification,responses: {'200': {description: OK}}}
+    delete: {summary: Delete notification,responses: {'204': {description: Deleted}}}
